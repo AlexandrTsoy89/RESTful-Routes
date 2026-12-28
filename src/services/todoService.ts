@@ -7,7 +7,6 @@ import type {
   GetTodosOptions,
   TodoStats,
 } from "@/types/todo.types";
-import { todo } from "node:test";
 
 const todos: Todo[] = [];
 
@@ -120,4 +119,3 @@ export function getStats(): TodoStats {
     byPriority,
   };
 }
-

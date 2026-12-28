@@ -74,14 +74,14 @@ export const validateTodoQuery: ValidationChain[] = [
     .isString()
     .bail()
     .isInt({ min: 1, max: 100 })
-    .withMessage("Limit must be beetwen 1 and 100"),
+    .withMessage("Limit must be between 1 and 100"),
 
   query("completed")
     .optional()
     .isString()
     .bail()
     .isIn(["true", "false"])
-    .withMessage("Comleted must be true or false"),
+    .withMessage("Completed must be true or false"),
 
   query("priority")
     .optional()
